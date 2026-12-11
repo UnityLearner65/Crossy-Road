@@ -51,13 +51,13 @@
         updateBannerVisibility();
       }
 
-      var buildUrl = "WebBuild";
-      var loaderUrl = buildUrl + "/Unity Games.loader.js";
+      var buildUrl = "Build";
+      var loaderUrl = buildUrl + "/WebBuild.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Unity Games.data.gz",
-        frameworkUrl: buildUrl + "/Unity Games.framework.js.gz",
-        codeUrl: buildUrl + "/Unity Games.wasm.gz",
+        dataUrl: buildUrl + "/WebBuild.data.unityweb",
+        frameworkUrl: buildUrl + "/WebBuild.framework.js.unityweb",
+        codeUrl: buildUrl + "/WebBuild.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "Crossy Road",
